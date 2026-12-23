@@ -13,6 +13,7 @@
 - CSS integre dans `public/index.html`
 - Nginx Alpine pour le serveur web
 - Docker Compose pour lancer le projet
+- PostgreSQL 16 Alpine
 - Git avec les branches `main`, `dev` et `feat/docs-ux`
 
 ## Organisation
@@ -22,6 +23,8 @@
 - `README.md` explique l'installation et le lancement du projet.
 - `.env.example` sert de modele sans contenir de secret.
 - `.env` doit rester ignore par Git.
+- `letterboxd-network` isole les services Docker du reste des reseaux.
+- `postgres-data` conserve les donnees PostgreSQL.
 
 ## Demarrage
 
