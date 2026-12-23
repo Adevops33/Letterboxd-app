@@ -13,6 +13,7 @@
 - CSS integre dans `public/index.html`
 - Nginx Alpine pour le serveur web
 - Docker Compose pour lancer le projet
+- PostgreSQL 16 Alpine
 - Git avec les branches `main`, `dev` et `feat/docs-ux`
 
 ## Organisation
@@ -22,6 +23,8 @@
 - `README.md` explique l'installation et le lancement du projet.
 - `.env.example` sert de modele sans contenir de secret.
 - `.env` doit rester ignore par Git.
+- `letterboxd-network` isole les services Docker du reste des reseaux.
+- `postgres-data` conserve les donnees PostgreSQL.
 
 ## Demarrage
 
@@ -48,6 +51,23 @@ docker compose down
 - Ajouter au README toute nouvelle instruction necessaire pour installer ou lancer une fonctionnalite.
 - Verifier `docker compose config` apres une modification de `docker-compose.yml`.
 - Verifier le rendu HTTP apres une modification de `public`.
+
+## HTML5 semantique
+
+- Utiliser les elements HTML5 adaptes : `header`, `nav`, `main`, `section`, `article` et `footer`.
+- Donner une structure logique aux titres avec un seul titre principal de niveau `h1`.
+- Associer correctement les libelles aux champs de formulaire.
+- Eviter les structures uniquement bases sur des elements generiques `div` ou `span` lorsqu'un element semantique existe.
+
+## Accessibilite RGAA AA
+
+- Respecter les exigences RGAA niveau AA lors des futures mises en page.
+- Ajouter un texte alternatif pertinent aux images porteuses d'information.
+- Conserver des contrastes suffisants entre les textes, les liens et les fonds.
+- Ne pas utiliser uniquement la couleur pour transmettre une information.
+- Permettre une navigation complete au clavier.
+- Conserver des textes lisibles et des informations visibles pour les lecteurs d'ecran.
+- Etre attentif aux zones de focus, aux liens explicites et aux messages d'erreur.
 
 ## Historique Git
 

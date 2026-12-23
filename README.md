@@ -41,11 +41,28 @@ Sur Windows, Docker Desktop peut fournir Docker et son integration WSL 2. Sur Li
 
 ## Architecture Docker
 
-Le fichier `docker-compose.yml` lance un serveur Nginx avec l'image `nginx:alpine`.
+Le fichier `docker-compose.yml` lance un serveur Nginx avec `nginx:alpine` et PostgreSQL avec `postgres:16-alpine`.
 
 - Le site est accessible sur http://localhost:8080.
 - Le port `8080` de la machine est relie au port `80` du conteneur.
 - Le dossier local `public` est monte en lecture seule dans le dossier web de Nginx.
+- Les services `web` et `db` utilisent le reseau interne `letterboxd-network`.
+- PostgreSQL conserve ses donnees dans le volume Docker nomme `postgres-data`.
+- Les variables PostgreSQL peuvent etre configurees dans un fichier `.env` local.
+
+Avant de lancer PostgreSQL, copier le modele de configuration :
+
+```bash
+cp .env.example .env
+```
+
+Sur Windows avec PowerShell, utiliser :
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Modifier ensuite les valeurs du fichier `.env` local. Ne jamais pousser ce fichier sur Git.
 
 ## Arreter le service
 
@@ -80,3 +97,4 @@ Letterboxd-app/
 ## Securite
 
 Le fichier `.env` est ignore par Git.
+Le fichier `.env.example` contient uniquement des valeurs factices.

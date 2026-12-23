@@ -4,8 +4,36 @@ services:
     restart: unless-stopped
     ports:
       - "8080:80"
+    depends_on:
+      db:
+        condition: service_healthy
     volumes:
       - type: bind
         source: ./public
         target: /usr/share/nginx/html
         read_only: true
+    networks:
+      - letterboxd-network
+
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-letterboxd}
+      POSTGRES_USER: ${POSTGRES_USER:-letterboxd}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-letterboxd} -d ${POSTGRES_DB:-letterboxd}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - letterboxd-network
+
+volumes:
+  postgres-data:
+
+networks:
+  letterboxd-network:
