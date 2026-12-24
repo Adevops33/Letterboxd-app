@@ -4,7 +4,7 @@
 
 Letterboxd est un réseau social consacré au cinéma : ses membres peuvent garder une trace des films vus, les noter, écrire des critiques et créer des listes à partager.
 
-Letterboxd-app est mon projet personnel inspiré de cet univers. L'objectif est de concevoir une expérience autour du suivi et du partage de découvertes cinématographiques. Pour le moment, le dépôt contient une page d'attente HTML/CSS aux couleurs du projet, servie par Nginx avec Docker Compose ; les fonctionnalités du service ne sont pas encore développées.
+Letterboxd-app est mon projet personnel inspiré de cet univers. L'objectif est de concevoir une expérience autour du suivi et du partage de découvertes cinématographiques. Pour le moment, le dépôt contient une page d'attente HTML/CSS aux couleurs du projet, servie par Nginx avec Docker Compose ; les fonctionnalités du service ne sont pas encore développées
 
 Auteur : **Amine Bouziane**
 
