@@ -11,6 +11,7 @@ Auteur : **Amine Bouziane**
 ## Suivi du projet
 
 - Tableau Trello : [Letterboxd – Suivi Agile](https://trello.com/invite/b/6b23e7213339a7c5fd7e6765/ATTI5d98f85a89492f20d089911bc009b13fCDA7C995/letterboxd-suivi-agile)
+- Maquette Figma : [Letterboxd UI-UX](https://www.figma.com/design/w4NvKqtRQM4YpVk2vyWnlE/Letterboxd_UI-UX_Bouziane-Amine?node-id=1-4&t=TfqvDgYsaFjwQDnk-1)
 
 ## Ce que contient le projet
 
