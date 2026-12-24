@@ -2,9 +2,15 @@
 
 ## Projet
 
-Letterboxd-app est une première réalisation personnelle autour de l'univers Letterboxd. Cette étape presente une page d'attente programmee en HTML et CSS, puis affichee par un serveur Nginx lance dans Docker.
+Letterboxd est un réseau social consacré au cinéma : ses membres peuvent garder une trace des films vus, les noter, écrire des critiques et créer des listes à partager.
+
+Letterboxd-app est mon projet personnel inspiré de cet univers. L'objectif est de concevoir une expérience autour du suivi et du partage de découvertes cinématographiques. Pour le moment, le dépôt contient une page d'attente HTML/CSS aux couleurs du projet, servie par Nginx avec Docker Compose ; les fonctionnalités du service ne sont pas encore développées.
 
 Auteur : **Amine Bouziane**
+
+## Suivi du projet
+
+- Tableau Trello : [Letterboxd – Suivi Agile](https://trello.com/invite/b/6b23e7213339a7c5fd7e6765/ATTI5d98f85a89492f20d089911bc009b13fCDA7C995/letterboxd-suivi-agile)
 
 ## Ce que contient le projet
 
